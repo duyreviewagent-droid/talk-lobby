@@ -1,0 +1,4 @@
+node_modules
+.owner-secret
+fly.toml
+.DS_Store
